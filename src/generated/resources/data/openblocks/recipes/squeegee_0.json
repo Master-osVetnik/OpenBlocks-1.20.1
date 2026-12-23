@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:squeegee",
+ "pattern": [
+  "sss",
+  " w ",
+  " w "
+ ],
+ "key": {
+  "s": {
+   "item": "openblocks:sponge"
+  },
+  "w": {
+   "tag": "forge:rods/wooden"
+  }
+ },
+ "result": {
+  "item": "openblocks:squeegee"
+ }
+}

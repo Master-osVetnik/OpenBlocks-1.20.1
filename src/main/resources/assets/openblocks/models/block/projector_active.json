@@ -1,0 +1,21 @@
+{
+ "parent": "minecraft:block/block",
+ "loader": "forge:composite",
+ "textures": {
+  "particle": "minecraft:block/smooth_stone"
+ },
+ "children": {
+  "base": {
+   "parent": "openblocks:block/projector",
+   "render_type": "minecraft:solid"
+  },
+  "cone": {
+   "parent": "openblocks:block/projector_cone",
+   "render_type": "minecraft:translucent"
+  }
+ },
+ "item_render_order": [
+  "base",
+  "cone"
+ ]
+}

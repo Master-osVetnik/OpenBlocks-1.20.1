@@ -1,0 +1,42 @@
+{
+ "parent": "minecraft:block/thin_block",
+ "textures": {
+  "particle": "openblocks:block/path",
+  "tex0": "openblocks:block/path"
+ },
+ "elements": [
+  {
+   "from": [
+    7.332,
+    0,
+    9.154
+   ],
+   "to": [
+    12.998,
+    1,
+    11.649
+   ],
+   "faces": {
+    "up": {
+     "texture": "#tex0"
+    },
+    "down": {
+     "texture": "#tex0",
+     "cullface": "down"
+    },
+    "north": {
+     "texture": "#tex0"
+    },
+    "south": {
+     "texture": "#tex0"
+    },
+    "east": {
+     "texture": "#tex0"
+    },
+    "west": {
+     "texture": "#tex0"
+    }
+   }
+  }
+ ]
+}

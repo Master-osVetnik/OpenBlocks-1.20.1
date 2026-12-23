@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:donation_station",
+ "pattern": [
+  "ppp",
+  "pcp",
+  "ppp"
+ ],
+ "key": {
+  "p": {
+   "item": "minecraft:porkchop"
+  },
+  "c": {
+   "tag": "forge:chests/wooden"
+  }
+ },
+ "result": {
+  "item": "openblocks:donation_station"
+ }
+}

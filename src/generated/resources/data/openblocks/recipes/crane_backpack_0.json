@@ -1,0 +1,34 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "openblocks:crane_backpack",
+ "ingredients": [
+  {
+   "item": "openblocks:crane_engine"
+  },
+  {
+   "item": "openblocks:crane_magnet"
+  },
+  {
+   "item": "openblocks:beam"
+  },
+  {
+   "item": "openblocks:beam"
+  },
+  {
+   "item": "openblocks:line"
+  },
+  {
+   "item": "openblocks:line"
+  },
+  {
+   "item": "openblocks:line"
+  },
+  {
+   "item": "minecraft:leather"
+  }
+ ],
+ "result": {
+  "item": "openblocks:crane_backpack"
+ }
+}

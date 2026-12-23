@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "openblocks:block/paint_can"
+  },
+  "facing=east": {
+   "model": "openblocks:block/paint_can",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "openblocks:block/paint_can",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "openblocks:block/paint_can",
+   "y": 270
+  }
+ }
+}

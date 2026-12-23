@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "openblocks:grave",
+   "required": false
+  },
+  {
+   "id": "openblocks:path",
+   "required": false
+  },
+  {
+   "id": "openblocks:golden_egg",
+   "required": false
+  }
+ ]
+}

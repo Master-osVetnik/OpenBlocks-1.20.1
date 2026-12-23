@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "openblocks:imaginary",
+ "ingredients": [
+  {
+   "tag": "forge:dyes/gray"
+  },
+  {
+   "item": "minecraft:paper"
+  },
+  {
+   "item": "minecraft:ender_eye"
+  },
+  {
+   "tag": "forge:slimeballs"
+  }
+ ],
+ "result": {
+  "item": "openblocks:crayon",
+  "nbt": {
+   "Uses": 10.0,
+   "Color": 4408131,
+   "Mode": 0
+  }
+ }
+}

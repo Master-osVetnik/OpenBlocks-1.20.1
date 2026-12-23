@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:scaffolding",
+ "pattern": [
+  "sss",
+  "s s",
+  "sss"
+ ],
+ "key": {
+  "s": {
+   "tag": "forge:rods/wooden"
+  }
+ },
+ "result": {
+  "item": "openblocks:scaffolding",
+  "count": 8
+ }
+}

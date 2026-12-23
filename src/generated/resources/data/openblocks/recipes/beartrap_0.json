@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:beartrap",
+ "pattern": [
+  "fif",
+  "fif",
+  "fif"
+ ],
+ "key": {
+  "f": {
+   "item": "minecraft:iron_bars"
+  },
+  "i": {
+   "tag": "forge:ingots/iron"
+  }
+ },
+ "result": {
+  "item": "openblocks:beartrap"
+ }
+}

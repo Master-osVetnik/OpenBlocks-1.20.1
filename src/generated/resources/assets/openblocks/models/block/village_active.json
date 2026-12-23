@@ -1,0 +1,7 @@
+{
+ "parent": "openblocks:block/village",
+ "textures": {
+  "side": "openblocks:block/village_side_active",
+  "back": "openblocks:block/village_back_active"
+ }
+}

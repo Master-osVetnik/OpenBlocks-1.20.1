@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:line",
+ "pattern": [
+  "sss",
+  "bbb",
+  "sss"
+ ],
+ "key": {
+  "b": {
+   "tag": "forge:slimeballs"
+  },
+  "s": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "item": "openblocks:line",
+  "count": 2
+ }
+}

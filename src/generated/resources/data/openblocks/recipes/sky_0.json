@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:sky",
+ "pattern": [
+  "geg",
+  "gsg",
+  "geg"
+ ],
+ "key": {
+  "s": {
+   "item": "minecraft:end_stone"
+  },
+  "e": {
+   "item": "minecraft:ender_eye"
+  },
+  "g": {
+   "tag": "forge:glass/colorless"
+  }
+ },
+ "result": {
+  "item": "openblocks:sky",
+  "count": 6
+ }
+}

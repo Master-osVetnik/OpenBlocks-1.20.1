@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:empty_map",
+ "pattern": [
+  " m ",
+  "mcm",
+  " m "
+ ],
+ "key": {
+  "c": {
+   "item": "openblocks:map_controller"
+  },
+  "m": {
+   "item": "openblocks:map_memory"
+  }
+ },
+ "result": {
+  "item": "openblocks:empty_map",
+  "nbt": {
+   "Scale": 0
+  }
+ }
+}

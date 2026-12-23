@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "openblocks:ladder",
+ "ingredients": [
+  {
+   "item": "minecraft:ladder"
+  },
+  {
+   "tag": "minecraft:wooden_trapdoors"
+  }
+ ],
+ "result": {
+  "item": "openblocks:ladder"
+ }
+}

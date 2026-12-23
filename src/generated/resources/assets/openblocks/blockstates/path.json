@@ -1,0 +1,102 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "openblocks:block/path_0"
+   },
+   {
+    "model": "openblocks:block/path_1"
+   },
+   {
+    "model": "openblocks:block/path_2"
+   },
+   {
+    "model": "openblocks:block/path_3"
+   },
+   {
+    "model": "openblocks:block/path_4"
+   },
+   {
+    "model": "openblocks:block/path_5"
+   },
+   {
+    "model": "openblocks:block/path_6"
+   },
+   {
+    "model": "openblocks:block/path_7"
+   },
+   {
+    "model": "openblocks:block/path_8"
+   },
+   {
+    "model": "openblocks:block/path_9"
+   },
+   {
+    "model": "openblocks:block/path_10"
+   },
+   {
+    "model": "openblocks:block/path_11"
+   },
+   {
+    "model": "openblocks:block/path_12"
+   },
+   {
+    "model": "openblocks:block/path_13"
+   },
+   {
+    "model": "openblocks:block/path_14"
+   },
+   {
+    "model": "openblocks:block/path_15"
+   },
+   {
+    "model": "openblocks:block/path_16"
+   },
+   {
+    "model": "openblocks:block/path_17"
+   },
+   {
+    "model": "openblocks:block/path_18"
+   },
+   {
+    "model": "openblocks:block/path_19"
+   },
+   {
+    "model": "openblocks:block/path_20"
+   },
+   {
+    "model": "openblocks:block/path_21"
+   },
+   {
+    "model": "openblocks:block/path_22"
+   },
+   {
+    "model": "openblocks:block/path_23"
+   },
+   {
+    "model": "openblocks:block/path_24"
+   },
+   {
+    "model": "openblocks:block/path_25"
+   },
+   {
+    "model": "openblocks:block/path_26"
+   },
+   {
+    "model": "openblocks:block/path_27"
+   },
+   {
+    "model": "openblocks:block/path_28"
+   },
+   {
+    "model": "openblocks:block/path_29"
+   },
+   {
+    "model": "openblocks:block/path_30"
+   },
+   {
+    "model": "openblocks:block/path_31"
+   }
+  ]
+ }
+}

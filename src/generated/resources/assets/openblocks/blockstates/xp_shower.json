@@ -1,0 +1,20 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "openblocks:block/xp_shower",
+   "y": 180
+  },
+  "facing=east": {
+   "model": "openblocks:block/xp_shower",
+   "y": 270
+  },
+  "facing=south": {
+   "model": "openblocks:block/xp_shower",
+   "y": 0
+  },
+  "facing=west": {
+   "model": "openblocks:block/xp_shower",
+   "y": 90
+  }
+ }
+}

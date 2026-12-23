@@ -1,0 +1,7 @@
+{
+ "parent": "openblocks:block/big_button_inactive",
+ "textures": {
+  "all": "minecraft:block/oak_planks",
+  "particle": "minecraft:block/oak_planks"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "openblocks:block/sprinkler_base"
+  },
+  "axis=z": {
+   "model": "openblocks:block/sprinkler_base",
+   "y": 270
+  }
+ }
+}

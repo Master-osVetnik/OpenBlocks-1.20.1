@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:village_highlighter",
+ "pattern": [
+  "www",
+  "wew",
+  "ccc"
+ ],
+ "key": {
+  "c": {
+   "tag": "forge:cobblestone"
+  },
+  "e": {
+   "tag": "forge:gems/emerald"
+  },
+  "w": {
+   "tag": "minecraft:planks"
+  }
+ },
+ "result": {
+  "item": "openblocks:village_highlighter"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:crane_magnet",
+ "pattern": [
+  "yib",
+  "iri"
+ ],
+ "key": {
+  "r": {
+   "tag": "forge:dusts/redstone"
+  },
+  "b": {
+   "tag": "forge:dyes/black"
+  },
+  "i": {
+   "tag": "forge:ingots/iron"
+  },
+  "y": {
+   "tag": "forge:dyes/yellow"
+  }
+ },
+ "result": {
+  "item": "openblocks:crane_magnet"
+ }
+}

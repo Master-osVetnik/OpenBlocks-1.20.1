@@ -1,0 +1,141 @@
+{
+ "parent": "minecraft:block/thin_block",
+ "textures": {
+  "particle": "openblocks:block/path",
+  "tex0": "openblocks:block/path"
+ },
+ "elements": [
+  {
+   "from": [
+    3.186,
+    0,
+    2.925
+   ],
+   "to": [
+    7.252,
+    1,
+    9.064
+   ],
+   "faces": {
+    "up": {
+     "texture": "#tex0"
+    },
+    "down": {
+     "texture": "#tex0",
+     "cullface": "down"
+    },
+    "north": {
+     "texture": "#tex0"
+    },
+    "south": {
+     "texture": "#tex0"
+    },
+    "east": {
+     "texture": "#tex0"
+    },
+    "west": {
+     "texture": "#tex0"
+    }
+   }
+  },
+  {
+   "from": [
+    4.527,
+    0,
+    0.562
+   ],
+   "to": [
+    8.471,
+    1,
+    2.691
+   ],
+   "faces": {
+    "up": {
+     "texture": "#tex0"
+    },
+    "down": {
+     "texture": "#tex0",
+     "cullface": "down"
+    },
+    "north": {
+     "texture": "#tex0"
+    },
+    "south": {
+     "texture": "#tex0"
+    },
+    "east": {
+     "texture": "#tex0"
+    },
+    "west": {
+     "texture": "#tex0"
+    }
+   }
+  },
+  {
+   "from": [
+    12.554,
+    0,
+    6.849
+   ],
+   "to": [
+    14.619,
+    1,
+    11.401
+   ],
+   "faces": {
+    "up": {
+     "texture": "#tex0"
+    },
+    "down": {
+     "texture": "#tex0",
+     "cullface": "down"
+    },
+    "north": {
+     "texture": "#tex0"
+    },
+    "south": {
+     "texture": "#tex0"
+    },
+    "east": {
+     "texture": "#tex0"
+    },
+    "west": {
+     "texture": "#tex0"
+    }
+   }
+  },
+  {
+   "from": [
+    9.015,
+    0,
+    8.865
+   ],
+   "to": [
+    11.182,
+    1,
+    12.367
+   ],
+   "faces": {
+    "up": {
+     "texture": "#tex0"
+    },
+    "down": {
+     "texture": "#tex0",
+     "cullface": "down"
+    },
+    "north": {
+     "texture": "#tex0"
+    },
+    "south": {
+     "texture": "#tex0"
+    },
+    "east": {
+     "texture": "#tex0"
+    },
+    "west": {
+     "texture": "#tex0"
+    }
+   }
+  }
+ ]
+}

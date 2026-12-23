@@ -1,0 +1,28 @@
+{
+ "sources": [
+  {
+   "type": "single",
+   "resource": "openblocks:models/luggage_normal_body"
+  },
+  {
+   "type": "single",
+   "resource": "openblocks:models/luggage_normal_leg"
+  },
+  {
+   "type": "single",
+   "resource": "openblocks:models/luggage_special_body"
+  },
+  {
+   "type": "single",
+   "resource": "openblocks:models/luggage_special_leg"
+  },
+  {
+   "type": "single",
+   "resource": "openblocks:models/paint_mixer"
+  },
+  {
+   "type": "single",
+   "resource": "minecraft:font/ascii"
+  }
+ ]
+}

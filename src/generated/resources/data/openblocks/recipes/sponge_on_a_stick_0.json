@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:sponge_on_a_stick",
+ "pattern": [
+  " s ",
+  " w ",
+  " w "
+ ],
+ "key": {
+  "s": {
+   "item": "openblocks:sponge"
+  },
+  "w": {
+   "tag": "forge:rods/wooden"
+  }
+ },
+ "result": {
+  "item": "openblocks:sponge_on_a_stick"
+ }
+}

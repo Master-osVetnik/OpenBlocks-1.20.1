@@ -1,0 +1,8 @@
+{
+ "parent": "openblocks:block/imaginary_panel",
+ "textures": {
+  "block": "openblocks:block/pencil_block",
+  "full_panel": "openblocks:block/pencil_panel",
+  "half_panel": "openblocks:block/pencil_half_panel"
+ }
+}

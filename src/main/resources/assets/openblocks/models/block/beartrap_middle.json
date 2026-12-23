@@ -1,0 +1,148 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "all": "openblocks:block/beartrap",
+  "particle": "openblocks:block/beartrap"
+ },
+ "elements": [
+  {
+   "name": "middle",
+   "from": [
+    7.5,
+    7.5,
+    0
+   ],
+   "to": [
+    8.5,
+    8.5,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12,
+      10,
+      13,
+      11
+     ],
+     "texture": "#all"
+    },
+    "east": {
+     "uv": [
+      0,
+      13,
+      16,
+      14
+     ],
+     "texture": "#all"
+    },
+    "south": {
+     "uv": [
+      5,
+      12,
+      6,
+      13
+     ],
+     "texture": "#all"
+    },
+    "west": {
+     "uv": [
+      0,
+      8,
+      16,
+      9
+     ],
+     "texture": "#all"
+    },
+    "up": {
+     "uv": [
+      5,
+      0,
+      6,
+      16
+     ],
+     "texture": "#all"
+    },
+    "down": {
+     "uv": [
+      12,
+      0,
+      13,
+      16
+     ],
+     "texture": "#all",
+     "cullface": "down"
+    }
+   }
+  },
+  {
+   "name": "trigger",
+   "from": [
+    6.5,
+    8.5,
+    6.5
+   ],
+   "to": [
+    9.5,
+    9.5,
+    9.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4,
+      7,
+      7,
+      8
+     ],
+     "texture": "#all"
+    },
+    "east": {
+     "uv": [
+      9,
+      9,
+      12,
+      10
+     ],
+     "texture": "#all"
+    },
+    "south": {
+     "uv": [
+      10,
+      4,
+      13,
+      5
+     ],
+     "texture": "#all"
+    },
+    "west": {
+     "uv": [
+      3,
+      12,
+      6,
+      13
+     ],
+     "texture": "#all"
+    },
+    "up": {
+     "uv": [
+      4,
+      5,
+      7,
+      8
+     ],
+     "texture": "#all"
+    },
+    "down": {
+     "uv": [
+      11,
+      11,
+      14,
+      14
+     ],
+     "texture": "#all"
+    }
+   }
+  }
+ ]
+}

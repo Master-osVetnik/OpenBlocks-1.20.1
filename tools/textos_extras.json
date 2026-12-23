@@ -1,0 +1,77 @@
+{
+ "openblocks.lib.book.page": {
+  "pt_br": "Página %s de %s"
+ },
+ "openblocks.lib.structure.endcity": {
+  "pt_br": "Cidade do End"
+ },
+ "openblocks.lib.structure.mineshaft": {
+  "pt_br": "Mina abandonada"
+ },
+ "openblocks.lib.structure.fortress": {
+  "pt_br": "Fortaleza do Nether"
+ },
+ "openblocks.lib.structure.temple": {
+  "pt_br": "Templo"
+ },
+ "openblocks.lib.structure.stronghold": {
+  "pt_br": "Fortaleza"
+ },
+ "openblocks.lib.structure.village": {
+  "pt_br": "Vila"
+ },
+ "openblocks.lib.structure.monument": {
+  "pt_br": "Monumento oceânico"
+ },
+ "openblocks.lib.structure.mansion": {
+  "pt_br": "Mansão da floresta"
+ },
+ "entity.openblocks.hang_glider": {
+  "en_us": "Hang Glider",
+  "pt_br": "Planador"
+ },
+ "entity.openblocks.player_magnet": {
+  "en_us": "Crane Magnet",
+  "pt_br": "Ímã do Guindaste"
+ },
+ "entity.openblocks.mounted_block": {
+  "en_us": "Carried Block",
+  "pt_br": "Bloco Carregado"
+ },
+ "entity.openblocks.block": {
+  "en_us": "Flying Block",
+  "pt_br": "Bloco Voador"
+ },
+ "entity.openblocks.luggage": {
+  "en_us": "Luggage",
+  "pt_br": "Bagagem"
+ },
+ "entity.openblocks.golden_eye": {
+  "en_us": "Golden Eye",
+  "pt_br": "Olho Dourado"
+ },
+ "entity.openblocks.mini_me": {
+  "en_us": "Mini Me",
+  "pt_br": "Mini Eu"
+ },
+ "entity.openblocks.xp_orb_no_fly": {
+  "en_us": "Experience Orb",
+  "pt_br": "Orbe de Experiência"
+ },
+ "entity.openblocks.item_projectile": {
+  "en_us": "Item",
+  "pt_br": "Item"
+ },
+ "entity.openblocks.cartographer": {
+  "en_us": "Cartographer",
+  "pt_br": "Cartógrafo"
+ },
+ "entity.openblocks.glyph": {
+  "en_us": "Glyph",
+  "pt_br": "Glifo"
+ },
+ "entity.minecraft.villager.openblocks.audiophile": {
+  "en_us": "Audiophile",
+  "pt_br": "Audiófilo"
+ }
+}

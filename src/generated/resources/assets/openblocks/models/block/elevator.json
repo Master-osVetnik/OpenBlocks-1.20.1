@@ -1,0 +1,6 @@
+{
+ "parent": "openblocks:block/cube_all_tinted",
+ "textures": {
+  "all": "openblocks:block/elevator"
+ }
+}

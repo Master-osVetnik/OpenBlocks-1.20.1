@@ -1,0 +1,11 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "openblocks:block/auto_anvil"
+  },
+  "axis=z": {
+   "model": "openblocks:block/auto_anvil",
+   "y": 270
+  }
+ }
+}

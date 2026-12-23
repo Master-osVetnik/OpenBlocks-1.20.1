@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "openblocks:block/trophy_base"
+  },
+  "facing=east": {
+   "model": "openblocks:block/trophy_base",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "openblocks:block/trophy_base",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "openblocks:block/trophy_base",
+   "y": 270
+  }
+ }
+}

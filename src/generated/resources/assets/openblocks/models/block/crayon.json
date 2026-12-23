@@ -1,0 +1,57 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "openblocks:item/crayon_1",
+  "layer1": "openblocks:item/crayon_2"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "openblocks:mode": 0
+   },
+   "model": "openblocks:item/crayon_block"
+  },
+  {
+   "predicate": {
+    "openblocks:mode": 1
+   },
+   "model": "openblocks:item/crayon_panel"
+  },
+  {
+   "predicate": {
+    "openblocks:mode": 2
+   },
+   "model": "openblocks:item/crayon_half"
+  },
+  {
+   "predicate": {
+    "openblocks:mode": 3
+   },
+   "model": "openblocks:item/crayon_stairs"
+  },
+  {
+   "predicate": {
+    "openblocks:mode": 4
+   },
+   "model": "openblocks:item/crayon_inverted_block"
+  },
+  {
+   "predicate": {
+    "openblocks:mode": 5
+   },
+   "model": "openblocks:item/crayon_inverted_panel"
+  },
+  {
+   "predicate": {
+    "openblocks:mode": 6
+   },
+   "model": "openblocks:item/crayon_inverted_half"
+  },
+  {
+   "predicate": {
+    "openblocks:mode": 7
+   },
+   "model": "openblocks:item/crayon_inverted_stairs"
+  }
+ ]
+}

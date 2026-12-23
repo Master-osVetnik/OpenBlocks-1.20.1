@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:crane_control",
+ "pattern": [
+  "ili",
+  "grg",
+  "iri"
+ ],
+ "key": {
+  "r": {
+   "tag": "forge:dusts/redstone"
+  },
+  "g": {
+   "tag": "forge:nuggets/gold"
+  },
+  "i": {
+   "tag": "forge:ingots/iron"
+  },
+  "l": {
+   "tag": "forge:dusts/glowstone"
+  }
+ },
+ "result": {
+  "item": "openblocks:crane_control"
+ }
+}

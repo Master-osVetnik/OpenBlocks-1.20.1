@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:drawing_table",
+ "pattern": [
+  "sks",
+  "pcp",
+  "ppp"
+ ],
+ "key": {
+  "p": {
+   "tag": "minecraft:planks"
+  },
+  "c": {
+   "item": "minecraft:crafting_table"
+  },
+  "s": {
+   "item": "openblocks:unprepared_stencil"
+  },
+  "k": {
+   "item": "openblocks:sketching_pencil"
+  }
+ },
+ "result": {
+  "item": "openblocks:drawing_table"
+ }
+}

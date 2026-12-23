@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "openblocks:pencil_glasses",
+ "ingredients": [
+  {
+   "item": "openblocks:pencil"
+  },
+  {
+   "item": "minecraft:paper"
+  }
+ ],
+ "result": {
+  "item": "openblocks:pencil_glasses"
+ }
+}

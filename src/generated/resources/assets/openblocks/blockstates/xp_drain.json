@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "openblocks:block/xp_drain"
+  },
+  "facing=east": {
+   "model": "openblocks:block/xp_drain",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "openblocks:block/xp_drain",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "openblocks:block/xp_drain",
+   "y": 270
+  }
+ }
+}

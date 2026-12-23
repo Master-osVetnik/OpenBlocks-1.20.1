@@ -1,0 +1,29 @@
+{
+ "parent": "minecraft:block/block",
+ "loader": "forge:composite",
+ "textures": {
+  "particle": "openblocks:block/guide_side_new"
+ },
+ "children": {
+  "inner": {
+   "parent": "openblocks:block/guide_inner",
+   "render_type": "minecraft:solid",
+   "textures": {
+    "texture": "openblocks:block/guide_center_normal",
+    "particle": "openblocks:block/guide_center_normal"
+   }
+  },
+  "outer": {
+   "parent": "minecraft:block/cube_column",
+   "render_type": "minecraft:translucent",
+   "textures": {
+    "end": "openblocks:block/guide_top_new",
+    "side": "openblocks:block/guide_side_new"
+   }
+  }
+ },
+ "item_render_order": [
+  "inner",
+  "outer"
+ ]
+}

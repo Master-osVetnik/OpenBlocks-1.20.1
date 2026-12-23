@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:luggage",
+ "pattern": [
+  "sds",
+  "scs",
+  "sss"
+ ],
+ "key": {
+  "s": {
+   "tag": "forge:rods/wooden"
+  },
+  "c": {
+   "tag": "forge:chests/wooden"
+  },
+  "d": {
+   "tag": "forge:gems/diamond"
+  }
+ },
+ "result": {
+  "item": "openblocks:luggage"
+ }
+}

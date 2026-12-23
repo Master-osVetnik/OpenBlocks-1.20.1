@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:rope_ladder",
+ "pattern": [
+  "sts",
+  "sts",
+  "sts"
+ ],
+ "key": {
+  "s": {
+   "item": "minecraft:string"
+  },
+  "t": {
+   "tag": "forge:rods/wooden"
+  }
+ },
+ "result": {
+  "item": "openblocks:rope_ladder",
+  "count": 8
+ }
+}

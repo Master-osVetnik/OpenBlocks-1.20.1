@@ -1,0 +1,7 @@
+{
+ "parent": "openblocks:block/big_button_inventory",
+ "textures": {
+  "all": "minecraft:block/stone",
+  "particle": "minecraft:block/stone"
+ }
+}

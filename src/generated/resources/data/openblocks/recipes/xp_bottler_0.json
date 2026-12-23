@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:xp_bottler",
+ "pattern": [
+  "iii",
+  "ibi",
+  "iii"
+ ],
+ "key": {
+  "b": {
+   "item": "minecraft:glass_bottle"
+  },
+  "i": {
+   "tag": "forge:ingots/iron"
+  }
+ },
+ "result": {
+  "item": "openblocks:xp_bottler"
+ }
+}

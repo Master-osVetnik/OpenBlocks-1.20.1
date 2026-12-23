@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:flag",
+ "pattern": [
+  "scc",
+  "sc ",
+  "s  "
+ ],
+ "key": {
+  "c": {
+   "item": "minecraft:gray_carpet"
+  },
+  "s": {
+   "tag": "forge:rods/wooden"
+  }
+ },
+ "result": {
+  "item": "openblocks:gray_flag"
+ }
+}

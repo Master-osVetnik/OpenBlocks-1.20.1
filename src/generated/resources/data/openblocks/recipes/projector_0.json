@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:projector",
+ "pattern": [
+  "grl",
+  "iri",
+  "srs"
+ ],
+ "key": {
+  "r": {
+   "tag": "forge:dusts/redstone"
+  },
+  "s": {
+   "item": "minecraft:smooth_stone_slab"
+  },
+  "g": {
+   "tag": "forge:dusts/glowstone"
+  },
+  "i": {
+   "tag": "forge:ingots/iron"
+  },
+  "l": {
+   "tag": "forge:gems/lapis"
+  }
+ },
+ "result": {
+  "item": "openblocks:projector"
+ }
+}

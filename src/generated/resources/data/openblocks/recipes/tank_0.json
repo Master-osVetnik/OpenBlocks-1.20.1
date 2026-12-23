@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:tank",
+ "pattern": [
+  "ogo",
+  "ggg",
+  "ogo"
+ ],
+ "key": {
+  "g": {
+   "tag": "forge:glass_panes"
+  },
+  "o": {
+   "item": "minecraft:obsidian"
+  }
+ },
+ "result": {
+  "item": "openblocks:tank",
+  "count": 2
+ }
+}

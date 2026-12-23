@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "openblocks:cartographer",
+ "ingredients": [
+  {
+   "item": "openblocks:assistant_base"
+  },
+  {
+   "item": "minecraft:ender_eye"
+  }
+ ],
+ "result": {
+  "item": "openblocks:cartographer"
+ }
+}

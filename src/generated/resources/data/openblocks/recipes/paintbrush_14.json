@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "openblocks:paintbrush",
+ "ingredients": [
+  {
+   "item": "openblocks:paintbrush"
+  },
+  {
+   "tag": "forge:dyes/magenta"
+  }
+ ],
+ "result": {
+  "item": "openblocks:paintbrush",
+  "nbt": {
+   "color": 12801229
+  }
+ }
+}

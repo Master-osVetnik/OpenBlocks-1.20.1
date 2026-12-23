@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "openblocks:sky",
+ "ingredients": [
+  {
+   "item": "openblocks:sky_inverted"
+  },
+  {
+   "item": "minecraft:redstone_torch"
+  }
+ ],
+ "result": {
+  "item": "openblocks:sky"
+ }
+}

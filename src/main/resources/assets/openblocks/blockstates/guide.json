@@ -1,0 +1,43 @@
+{
+ "variants": {
+  "orientation=xp_yp": {
+   "model": "openblocks:block/guide"
+  },
+  "orientation=xn_yp": {
+   "model": "openblocks:block/guide",
+   "y": 180
+  },
+  "orientation=zp_yp": {
+   "model": "openblocks:block/guide",
+   "y": 90
+  },
+  "orientation=zn_yp": {
+   "model": "openblocks:block/guide",
+   "y": 270
+  },
+  "orientation=yp_xn": {
+   "model": "openblocks:block/guide_yp_xn"
+  },
+  "orientation=yn_xn": {
+   "model": "openblocks:block/guide_yn_xn"
+  },
+  "orientation=zp_xn": {
+   "model": "openblocks:block/guide_zp_xn"
+  },
+  "orientation=zn_xn": {
+   "model": "openblocks:block/guide_zn_xn"
+  },
+  "orientation=xp_zn": {
+   "model": "openblocks:block/guide_xp_zn"
+  },
+  "orientation=xn_zn": {
+   "model": "openblocks:block/guide_xn_zn"
+  },
+  "orientation=yp_zn": {
+   "model": "openblocks:block/guide_yp_zn"
+  },
+  "orientation=yn_zn": {
+   "model": "openblocks:block/guide_yn_zn"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "openblocks:imaginary",
+ "ingredients": [
+  {
+   "item": "minecraft:charcoal"
+  },
+  {
+   "tag": "forge:rods/wooden"
+  },
+  {
+   "item": "minecraft:ender_eye"
+  },
+  {
+   "tag": "forge:slimeballs"
+  }
+ ],
+ "result": {
+  "item": "openblocks:pencil",
+  "nbt": {
+   "Uses": 10.0,
+   "Mode": 0
+  }
+ }
+}

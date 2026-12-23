@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:canvas",
+ "pattern": [
+  "ppp",
+  "pfp",
+  "ppp"
+ ],
+ "key": {
+  "p": {
+   "item": "minecraft:paper"
+  },
+  "f": {
+   "tag": "minecraft:wooden_fences"
+  }
+ },
+ "result": {
+  "item": "openblocks:canvas",
+  "count": 9
+ }
+}

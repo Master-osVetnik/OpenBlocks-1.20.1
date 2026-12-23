@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:cannon",
+ "pattern": [
+  " d ",
+  " f ",
+  "iri"
+ ],
+ "key": {
+  "r": {
+   "tag": "forge:storage_blocks/redstone"
+  },
+  "d": {
+   "item": "minecraft:dispenser"
+  },
+  "f": {
+   "item": "minecraft:iron_bars"
+  },
+  "i": {
+   "tag": "forge:ingots/iron"
+  }
+ },
+ "result": {
+  "item": "openblocks:cannon"
+ }
+}

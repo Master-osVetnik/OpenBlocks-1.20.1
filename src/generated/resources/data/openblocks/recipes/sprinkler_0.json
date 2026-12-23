@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:sprinkler",
+ "pattern": [
+  "ifi",
+  "iri",
+  "ifi"
+ ],
+ "key": {
+  "r": {
+   "item": "minecraft:redstone_torch"
+  },
+  "f": {
+   "item": "minecraft:iron_bars"
+  },
+  "i": {
+   "tag": "forge:ingots/iron"
+  }
+ },
+ "result": {
+  "item": "openblocks:sprinkler"
+ }
+}

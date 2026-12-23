@@ -1,0 +1,66 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "openblocks:item/manipulator_base",
+  "layer1": "openblocks:item/manipulator_lift_idle",
+  "layer2": "openblocks:item/manipulator_magnet_idle"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "openblocks:lift": 0,
+    "openblocks:magnet": 1
+   },
+   "model": "openblocks:item/crane_control_idle_detected"
+  },
+  {
+   "predicate": {
+    "openblocks:lift": 0,
+    "openblocks:magnet": 2
+   },
+   "model": "openblocks:item/crane_control_idle_locked"
+  },
+  {
+   "predicate": {
+    "openblocks:lift": 1,
+    "openblocks:magnet": 0
+   },
+   "model": "openblocks:item/crane_control_down_idle"
+  },
+  {
+   "predicate": {
+    "openblocks:lift": 1,
+    "openblocks:magnet": 1
+   },
+   "model": "openblocks:item/crane_control_down_detected"
+  },
+  {
+   "predicate": {
+    "openblocks:lift": 1,
+    "openblocks:magnet": 2
+   },
+   "model": "openblocks:item/crane_control_down_locked"
+  },
+  {
+   "predicate": {
+    "openblocks:lift": 2,
+    "openblocks:magnet": 0
+   },
+   "model": "openblocks:item/crane_control_up_idle"
+  },
+  {
+   "predicate": {
+    "openblocks:lift": 2,
+    "openblocks:magnet": 1
+   },
+   "model": "openblocks:item/crane_control_up_detected"
+  },
+  {
+   "predicate": {
+    "openblocks:lift": 2,
+    "openblocks:magnet": 2
+   },
+   "model": "openblocks:item/crane_control_up_locked"
+  }
+ ]
+}

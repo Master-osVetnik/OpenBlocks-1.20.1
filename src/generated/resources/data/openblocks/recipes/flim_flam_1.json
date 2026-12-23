@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "openblocks:flim_flam",
+ "ingredients": [
+  {
+   "item": "minecraft:book"
+  },
+  {
+   "tag": "forge:gems/emerald"
+  },
+  {
+   "tag": "forge:gems/emerald"
+  }
+ ],
+ "result": {
+  "item": "minecraft:enchanted_book",
+  "nbt": {
+   "StoredEnchantments": [
+    {
+     "id": "openblocks:flim_flam",
+     "lvl": 2
+    }
+   ]
+  }
+ }
+}

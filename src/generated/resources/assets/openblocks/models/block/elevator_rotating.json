@@ -1,0 +1,7 @@
+{
+ "parent": "openblocks:block/cube_top_tinted",
+ "textures": {
+  "side": "openblocks:block/elevator",
+  "top": "openblocks:block/elevator_rot"
+ }
+}

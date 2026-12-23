@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:auto_enchantment_table",
+ "pattern": [
+  "iii",
+  "iei",
+  "rrr"
+ ],
+ "key": {
+  "r": {
+   "tag": "forge:dusts/redstone"
+  },
+  "e": {
+   "item": "minecraft:enchanting_table"
+  },
+  "i": {
+   "tag": "forge:ingots/iron"
+  }
+ },
+ "result": {
+  "item": "openblocks:auto_enchantment_table"
+ }
+}

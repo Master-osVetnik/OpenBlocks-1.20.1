@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:pedometer",
+ "pattern": [
+  "www",
+  "rcr",
+  "www"
+ ],
+ "key": {
+  "r": {
+   "tag": "forge:dusts/redstone"
+  },
+  "c": {
+   "item": "minecraft:clock"
+  },
+  "w": {
+   "tag": "minecraft:planks"
+  }
+ },
+ "result": {
+  "item": "openblocks:pedometer"
+ }
+}

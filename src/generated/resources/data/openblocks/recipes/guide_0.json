@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:guide",
+ "pattern": [
+  "grg",
+  "gtg",
+  "grg"
+ ],
+ "key": {
+  "r": {
+   "tag": "forge:dusts/redstone"
+  },
+  "t": {
+   "item": "minecraft:torch"
+  },
+  "g": {
+   "tag": "forge:glass"
+  }
+ },
+ "result": {
+  "item": "openblocks:guide"
+ }
+}

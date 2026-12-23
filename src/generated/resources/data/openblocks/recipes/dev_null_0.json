@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "openblocks:dev_null",
+ "ingredients": [
+  {
+   "tag": "forge:cobblestone"
+  },
+  {
+   "item": "minecraft:apple"
+  }
+ ],
+ "result": {
+  "item": "openblocks:dev_null"
+ }
+}

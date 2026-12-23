@@ -1,0 +1,7 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": { "layer0": "openblocks:item/hang_glider" },
+	"overrides": [
+		{ "predicate": { "openblocks:hidden": 1 }, "model": "openblocks:item/hang_glider_deployed" }
+	]
+}

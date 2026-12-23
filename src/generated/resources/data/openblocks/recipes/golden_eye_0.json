@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:golden_eye",
+ "pattern": [
+  "ggg",
+  "geg",
+  "ggg"
+ ],
+ "key": {
+  "e": {
+   "item": "minecraft:ender_eye"
+  },
+  "g": {
+   "tag": "forge:nuggets/gold"
+  }
+ },
+ "result": {
+  "item": "openblocks:golden_eye",
+  "nbt": {
+   "Damage": 100
+  }
+ }
+}

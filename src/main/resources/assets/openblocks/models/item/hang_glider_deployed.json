@@ -1,0 +1,11 @@
+{
+	"loader": "forge:separate_transforms",
+	"gui_light": "front",
+	"base": { "parent": "minecraft:item/generated", "textures": { "layer0": "openblocks:item/hang_glider" } },
+	"perspectives": {
+		"thirdperson_lefthand": { "parent": "openblocks:item/hang_glider_hidden" },
+		"thirdperson_righthand": { "parent": "openblocks:item/hang_glider_hidden" },
+		"firstperson_lefthand": { "parent": "openblocks:item/hang_glider_hidden" },
+		"firstperson_righthand": { "parent": "openblocks:item/hang_glider_hidden" }
+	}
+}

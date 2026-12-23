@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:map_memory",
+ "pattern": [
+  "rg",
+  "rg",
+  "rg"
+ ],
+ "key": {
+  "r": {
+   "tag": "forge:dusts/redstone"
+  },
+  "g": {
+   "tag": "forge:nuggets/gold"
+  }
+ },
+ "result": {
+  "item": "openblocks:map_memory"
+ }
+}

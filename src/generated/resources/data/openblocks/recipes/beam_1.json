@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:beam",
+ "pattern": [
+  "iii",
+  "y b",
+  "iii"
+ ],
+ "key": {
+  "b": {
+   "tag": "forge:dyes/black"
+  },
+  "i": {
+   "tag": "forge:ingots/iron"
+  },
+  "y": {
+   "tag": "forge:dyes/yellow"
+  }
+ },
+ "result": {
+  "item": "openblocks:beam",
+  "count": 2
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:big_button_wood",
+ "pattern": [
+  "bb",
+  "bb"
+ ],
+ "key": {
+  "b": {
+   "tag": "minecraft:wooden_buttons"
+  }
+ },
+ "result": {
+  "item": "openblocks:big_button_wood"
+ }
+}

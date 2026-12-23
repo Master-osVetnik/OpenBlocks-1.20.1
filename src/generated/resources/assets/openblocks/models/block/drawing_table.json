@@ -1,0 +1,12 @@
+{
+ "parent": "minecraft:block/cube",
+ "textures": {
+  "particle": "openblocks:block/drawing_table",
+  "down": "openblocks:block/drawing_table",
+  "up": "openblocks:block/drawing_table_top",
+  "north": "openblocks:block/drawing_table_front",
+  "south": "openblocks:block/drawing_table",
+  "east": "openblocks:block/drawing_table",
+  "west": "openblocks:block/drawing_table"
+ }
+}

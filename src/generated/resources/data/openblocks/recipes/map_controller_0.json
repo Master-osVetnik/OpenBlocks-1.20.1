@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:map_controller",
+ "pattern": [
+  " r ",
+  "rgr",
+  " r "
+ ],
+ "key": {
+  "r": {
+   "tag": "forge:dusts/redstone"
+  },
+  "g": {
+   "tag": "forge:ingots/gold"
+  }
+ },
+ "result": {
+  "item": "openblocks:map_controller"
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "gamerule.openblocks:spawn_graves": "Spawn graves on player death (OpenBlocks)",
+ "stat.openblocks.bricks_dropped": "Bricks dropped",
+ "entity.openblocks.golden_eye": "Golden Eye",
+ "entity.openblocks.block": "Flying Block"
+}

@@ -1,0 +1,6 @@
+{
+ "parent": "openblocks:block/dev_null_3d_base",
+ "textures": {
+  "all": "openblocks:item/dev_zero_over_zero"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "parent": "minecraft:block/block",
+ "loader": "forge:composite",
+ "textures": {
+  "particle": "openblocks:block/beartrap"
+ },
+ "children": {
+  "middle": {
+   "parent": "openblocks:block/beartrap_middle",
+   "transform": {
+    "translation": [
+     0,
+     -0.46875,
+     0
+    ]
+   }
+  },
+  "left_jaw": {
+   "parent": "openblocks:block/beartrap_left_jaw",
+   "transform": {
+    "translation": [
+     0,
+     -0.46875,
+     0
+    ],
+    "rotation": {
+     "z": -18.75
+    },
+    "origin": "center"
+   }
+  },
+  "right_jaw": {
+   "parent": "openblocks:block/beartrap_right_jaw",
+   "transform": {
+    "translation": [
+     0,
+     -0.46875,
+     0
+    ],
+    "rotation": {
+     "z": 18.75
+    },
+    "origin": "center"
+   }
+  }
+ }
+}

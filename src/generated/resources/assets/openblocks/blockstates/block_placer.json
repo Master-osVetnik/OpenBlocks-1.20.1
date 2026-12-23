@@ -1,0 +1,30 @@
+{
+ "variants": {
+  "facing=up": {
+   "model": "openblocks:block/block_placer"
+  },
+  "facing=down": {
+   "model": "openblocks:block/block_placer",
+   "x": 180
+  },
+  "facing=north": {
+   "model": "openblocks:block/block_placer",
+   "x": 90
+  },
+  "facing=east": {
+   "model": "openblocks:block/block_placer",
+   "x": 90,
+   "y": 90
+  },
+  "facing=south": {
+   "model": "openblocks:block/block_placer",
+   "x": 90,
+   "y": 180
+  },
+  "facing=west": {
+   "model": "openblocks:block/block_placer",
+   "x": 90,
+   "y": 270
+  }
+ }
+}

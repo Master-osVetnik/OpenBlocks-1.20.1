@@ -1,0 +1,43 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "blades": "openblocks:block/fan_blades",
+  "particle": "openblocks:block/fan_blades"
+ },
+ "elements": [
+  {
+   "name": "blades",
+   "shade": false,
+   "from": [
+    3.5,
+    3.5,
+    6.5
+   ],
+   "to": [
+    12.5,
+    12.5,
+    7.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#blades"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#blades"
+    }
+   }
+  }
+ ]
+}

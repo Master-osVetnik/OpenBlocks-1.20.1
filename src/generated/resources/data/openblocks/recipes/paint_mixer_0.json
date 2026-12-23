@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:paint_mixer",
+ "pattern": [
+  "ooo",
+  "i i",
+  "iii"
+ ],
+ "key": {
+  "i": {
+   "tag": "forge:ingots/iron"
+  },
+  "o": {
+   "item": "minecraft:obsidian"
+  }
+ },
+ "result": {
+  "item": "openblocks:paint_mixer"
+ }
+}

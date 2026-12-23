@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:elevator",
+ "pattern": [
+  "www",
+  "wew",
+  "www"
+ ],
+ "key": {
+  "e": {
+   "item": "minecraft:ender_pearl"
+  },
+  "w": {
+   "item": "minecraft:magenta_wool"
+  }
+ },
+ "result": {
+  "item": "openblocks:magenta_elevator"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "side": "openblocks:block/block_placer_side",
+  "bottom": "openblocks:block/block_placer_back",
+  "top": "openblocks:block/block_placer_front"
+ }
+}

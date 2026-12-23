@@ -1,0 +1,6 @@
+{
+ "parent": "openblocks:item/glyph_base",
+ "textures": {
+  "glyph": "minecraft:font/ascii"
+ }
+}

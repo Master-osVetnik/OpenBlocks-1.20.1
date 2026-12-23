@@ -1,0 +1,14 @@
+{
+ "gamerule.openblocks:spawn_graves": "Criar túmulos quando jogadores morrem (OpenBlocks)",
+ "stat.openblocks.bricks_dropped": "Tijolos produzidos",
+ "entity.openblocks.golden_eye": "Olho Dourado",
+ "entity.openblocks.block": "Bloco Voador",
+ "openblocks.lib.structure.endcity": "Cidade do End",
+ "openblocks.lib.structure.mineshaft": "Mina Abandonada",
+ "openblocks.lib.structure.fortress": "Fortaleza do Nether",
+ "openblocks.lib.structure.temple": "Templo",
+ "openblocks.lib.structure.stronghold": "Fortaleza",
+ "openblocks.lib.structure.village": "Vila",
+ "openblocks.lib.structure.monument": "Monumento Oceânico",
+ "openblocks.lib.structure.mansion": "Mansão da Floresta"
+}

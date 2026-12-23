@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "openblocks:path",
+ "ingredients": [
+  {
+   "tag": "forge:stone"
+  },
+  {
+   "tag": "forge:cobblestone"
+  }
+ ],
+ "result": {
+  "item": "openblocks:path",
+  "count": 2
+ }
+}

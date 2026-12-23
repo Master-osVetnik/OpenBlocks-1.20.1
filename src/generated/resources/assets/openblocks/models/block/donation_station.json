@@ -1,0 +1,9 @@
+{
+ "parent": "minecraft:block/block",
+ "loader": "forge:obj",
+ "model": "openblocks:models/block/piggy.obj",
+ "flip_v": true,
+ "textures": {
+  "particle": "openblocks:block/donation_station"
+ }
+}

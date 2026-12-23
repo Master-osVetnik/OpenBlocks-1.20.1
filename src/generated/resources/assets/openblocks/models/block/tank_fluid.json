@@ -1,0 +1,107 @@
+{
+ "parent": "openblocks:block/tank_empty",
+ "overrides": [
+  {
+   "predicate": {
+    "openblocks:level": 0
+   },
+   "model": "openblocks:block/tank_fluid_0"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 1
+   },
+   "model": "openblocks:block/tank_fluid_1"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 2
+   },
+   "model": "openblocks:block/tank_fluid_2"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 3
+   },
+   "model": "openblocks:block/tank_fluid_3"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 4
+   },
+   "model": "openblocks:block/tank_fluid_4"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 5
+   },
+   "model": "openblocks:block/tank_fluid_5"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 6
+   },
+   "model": "openblocks:block/tank_fluid_6"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 7
+   },
+   "model": "openblocks:block/tank_fluid_7"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 8
+   },
+   "model": "openblocks:block/tank_fluid_8"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 9
+   },
+   "model": "openblocks:block/tank_fluid_9"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 10
+   },
+   "model": "openblocks:block/tank_fluid_10"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 11
+   },
+   "model": "openblocks:block/tank_fluid_11"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 12
+   },
+   "model": "openblocks:block/tank_fluid_12"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 13
+   },
+   "model": "openblocks:block/tank_fluid_13"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 14
+   },
+   "model": "openblocks:block/tank_fluid_14"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 15
+   },
+   "model": "openblocks:block/tank_fluid_15"
+  },
+  {
+   "predicate": {
+    "openblocks:level": 16
+   },
+   "model": "openblocks:block/tank_fluid_16"
+  }
+ ]
+}

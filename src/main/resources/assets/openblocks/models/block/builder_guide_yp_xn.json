@@ -1,0 +1,11 @@
+{
+ "parent": "openblocks:block/builder_guide",
+ "transform": {
+  "origin": "center",
+  "rotation": [
+   {
+    "z": 90
+   }
+  ]
+ }
+}

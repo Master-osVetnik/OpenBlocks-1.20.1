@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:block_placer",
+ "pattern": [
+  "icc",
+  "src",
+  "icc"
+ ],
+ "key": {
+  "r": {
+   "tag": "forge:dusts/redstone"
+  },
+  "c": {
+   "tag": "forge:cobblestone"
+  },
+  "s": {
+   "item": "minecraft:piston"
+  },
+  "i": {
+   "tag": "forge:ingots/iron"
+  }
+ },
+ "result": {
+  "item": "openblocks:block_placer"
+ }
+}

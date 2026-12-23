@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "openblocks:elevator_rotating",
+ "ingredients": [
+  {
+   "item": "openblocks:orange_elevator"
+  },
+  {
+   "tag": "forge:ingots/iron"
+  },
+  {
+   "tag": "forge:ingots/iron"
+  }
+ ],
+ "result": {
+  "item": "openblocks:orange_rotating_elevator"
+ }
+}

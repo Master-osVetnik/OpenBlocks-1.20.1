@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:slimalyzer",
+ "pattern": [
+  "igi",
+  "isi",
+  "iri"
+ ],
+ "key": {
+  "r": {
+   "tag": "forge:dusts/redstone"
+  },
+  "s": {
+   "tag": "forge:slimeballs"
+  },
+  "g": {
+   "tag": "forge:glass_panes"
+  },
+  "i": {
+   "tag": "forge:ingots/iron"
+  }
+ },
+ "result": {
+  "item": "openblocks:slimalyzer"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "openblocks:item/stencil/creeper_face"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "openblocks:pattern": 0
+   },
+   "model": "openblocks:item/stencil/creeper_face"
+  },
+  {
+   "predicate": {
+    "openblocks:pattern": 1
+   },
+   "model": "openblocks:item/stencil/border"
+  },
+  {
+   "predicate": {
+    "openblocks:pattern": 2
+   },
+   "model": "openblocks:item/stencil/stripes"
+  },
+  {
+   "predicate": {
+    "openblocks:pattern": 3
+   },
+   "model": "openblocks:item/stencil/corner"
+  },
+  {
+   "predicate": {
+    "openblocks:pattern": 4
+   },
+   "model": "openblocks:item/stencil/corner2"
+  },
+  {
+   "predicate": {
+    "openblocks:pattern": 5
+   },
+   "model": "openblocks:item/stencil/corner3"
+  },
+  {
+   "predicate": {
+    "openblocks:pattern": 6
+   },
+   "model": "openblocks:item/stencil/hole"
+  },
+  {
+   "predicate": {
+    "openblocks:pattern": 7
+   },
+   "model": "openblocks:item/stencil/spiral"
+  },
+  {
+   "predicate": {
+    "openblocks:pattern": 8
+   },
+   "model": "openblocks:item/stencil/thickstripes"
+  },
+  {
+   "predicate": {
+    "openblocks:pattern": 9
+   },
+   "model": "openblocks:item/stencil/splat"
+  },
+  {
+   "predicate": {
+    "openblocks:pattern": 10
+   },
+   "model": "openblocks:item/stencil/storage"
+  },
+  {
+   "predicate": {
+    "openblocks:pattern": 11
+   },
+   "model": "openblocks:item/stencil/heart"
+  },
+  {
+   "predicate": {
+    "openblocks:pattern": 12
+   },
+   "model": "openblocks:item/stencil/heart2"
+  },
+  {
+   "predicate": {
+    "openblocks:pattern": 13
+   },
+   "model": "openblocks:item/stencil/music"
+  },
+  {
+   "predicate": {
+    "openblocks:pattern": 14
+   },
+   "model": "openblocks:item/stencil/balloon"
+  }
+ ]
+}

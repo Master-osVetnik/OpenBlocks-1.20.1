@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:sketching_pencil",
+ "pattern": [
+  "c  ",
+  " s ",
+  "  s"
+ ],
+ "key": {
+  "c": {
+   "tag": "minecraft:coals"
+  },
+  "s": {
+   "tag": "forge:rods/wooden"
+  }
+ },
+ "result": {
+  "item": "openblocks:sketching_pencil"
+ }
+}

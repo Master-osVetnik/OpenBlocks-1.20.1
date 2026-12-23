@@ -1,0 +1,11 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "openblocks:block/beartrap_empty"
+  },
+  "axis=z": {
+   "model": "openblocks:block/beartrap_empty",
+   "y": 270
+  }
+ }
+}

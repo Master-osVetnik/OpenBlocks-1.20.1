@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:golden_egg",
+ "pattern": [
+  "ggg",
+  "geg",
+  "ggg"
+ ],
+ "key": {
+  "e": {
+   "item": "minecraft:egg"
+  },
+  "g": {
+   "tag": "forge:ingots/gold"
+  }
+ },
+ "result": {
+  "item": "openblocks:golden_egg"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "openblocks:unprepared_stencil",
+ "pattern": [
+  " p ",
+  "pip",
+  " p "
+ ],
+ "key": {
+  "p": {
+   "item": "minecraft:paper"
+  },
+  "i": {
+   "tag": "forge:ingots/iron"
+  }
+ },
+ "result": {
+  "item": "openblocks:unprepared_stencil"
+ }
+}

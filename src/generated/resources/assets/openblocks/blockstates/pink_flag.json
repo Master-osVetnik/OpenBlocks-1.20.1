@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "openblocks:block/flag_wall"
+  },
+  "facing=east": {
+   "model": "openblocks:block/flag_wall",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "openblocks:block/flag_wall",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "openblocks:block/flag_wall",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "openblocks:block/flag_empty"
+  },
+  "facing=down": {
+   "model": "openblocks:block/flag_ground"
+  }
+ }
+}

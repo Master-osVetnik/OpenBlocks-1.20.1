@@ -1,0 +1,36 @@
+{
+ "variants": {
+  "facing=north,powered=true": {
+   "model": "openblocks:block/target_active",
+   "y": 180
+  },
+  "facing=north,powered=false": {
+   "model": "openblocks:block/target_inactive",
+   "y": 180
+  },
+  "facing=east,powered=true": {
+   "model": "openblocks:block/target_active",
+   "y": 270
+  },
+  "facing=east,powered=false": {
+   "model": "openblocks:block/target_inactive",
+   "y": 270
+  },
+  "facing=south,powered=true": {
+   "model": "openblocks:block/target_active",
+   "y": 0
+  },
+  "facing=south,powered=false": {
+   "model": "openblocks:block/target_inactive",
+   "y": 0
+  },
+  "facing=west,powered=true": {
+   "model": "openblocks:block/target_active",
+   "y": 90
+  },
+  "facing=west,powered=false": {
+   "model": "openblocks:block/target_inactive",
+   "y": 90
+  }
+ }
+}

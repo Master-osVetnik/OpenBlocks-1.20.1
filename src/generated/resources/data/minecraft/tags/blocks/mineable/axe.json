@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "openblocks:ladder",
+   "required": false
+  },
+  {
+   "id": "openblocks:drawing_table",
+   "required": false
+  },
+  {
+   "id": "openblocks:sponge",
+   "required": false
+  },
+  {
+   "id": "openblocks:big_button_wood",
+   "required": false
+  }
+ ]
+}

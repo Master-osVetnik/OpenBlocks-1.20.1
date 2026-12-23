@@ -1,0 +1,232 @@
+{
+ "values": [
+  {
+   "id": "openblocks:white_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:orange_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:magenta_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:light_blue_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:yellow_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:lime_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:pink_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:gray_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:light_gray_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:cyan_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:purple_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:blue_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:brown_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:green_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:red_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:black_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:white_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:orange_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:magenta_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:light_blue_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:yellow_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:lime_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:pink_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:gray_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:light_gray_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:cyan_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:purple_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:blue_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:brown_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:green_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:red_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:black_rotating_elevator",
+   "required": false
+  },
+  {
+   "id": "openblocks:auto_anvil",
+   "required": false
+  },
+  {
+   "id": "openblocks:auto_enchantment_table",
+   "required": false
+  },
+  {
+   "id": "openblocks:beartrap",
+   "required": false
+  },
+  {
+   "id": "openblocks:block_breaker",
+   "required": false
+  },
+  {
+   "id": "openblocks:block_placer",
+   "required": false
+  },
+  {
+   "id": "openblocks:item_dropper",
+   "required": false
+  },
+  {
+   "id": "openblocks:cannon",
+   "required": false
+  },
+  {
+   "id": "openblocks:donation_station",
+   "required": false
+  },
+  {
+   "id": "openblocks:guide",
+   "required": false
+  },
+  {
+   "id": "openblocks:builder_guide",
+   "required": false
+  },
+  {
+   "id": "openblocks:heal",
+   "required": false
+  },
+  {
+   "id": "openblocks:paint_mixer",
+   "required": false
+  },
+  {
+   "id": "openblocks:tank",
+   "required": false
+  },
+  {
+   "id": "openblocks:target",
+   "required": false
+  },
+  {
+   "id": "openblocks:trophy",
+   "required": false
+  },
+  {
+   "id": "openblocks:vacuum_hopper",
+   "required": false
+  },
+  {
+   "id": "openblocks:village_highlighter",
+   "required": false
+  },
+  {
+   "id": "openblocks:xp_bottler",
+   "required": false
+  },
+  {
+   "id": "openblocks:xp_shower",
+   "required": false
+  },
+  {
+   "id": "openblocks:projector",
+   "required": false
+  },
+  {
+   "id": "openblocks:sky",
+   "required": false
+  },
+  {
+   "id": "openblocks:sky_inverted",
+   "required": false
+  },
+  {
+   "id": "openblocks:fan",
+   "required": false
+  },
+  {
+   "id": "openblocks:sprinkler",
+   "required": false
+  },
+  {
+   "id": "openblocks:xp_drain",
+   "required": false
+  }
+ ]
+}

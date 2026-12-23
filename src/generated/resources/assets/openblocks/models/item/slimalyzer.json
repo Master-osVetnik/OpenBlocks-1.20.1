@@ -1,0 +1,14 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "openblocks:item/slimeoff"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "openblocks:active": 1
+   },
+   "model": "openblocks:item/slimalyzer_active"
+  }
+ ]
+}
